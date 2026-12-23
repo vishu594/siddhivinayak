@@ -3,109 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Siddhivinayak Temple Guesthouse | Peaceful Stay &amp; Darshan Guide in Varanasi</title>
+  <title>Siddhivinayak Temple Guesthouse | A Family-Run Sanctuary in the Heart of Varanasi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* Hospitality & Trust Psychology Palette */
-      --navy: #14213d;
-      --navy-light: #1f325c;
-      --bg: #fbf8f3;
-      --linen: #f2ece1;
+      --obsidian: #161412;
+      --charcoal: #26221e;
+      --ivory: #f9f6f0;
+      --sand: #f1eae0;
       --surface: #ffffff;
-      --saffron: #c87a19;
-      --saffron-soft: #fef3dc;
-      --terracotta: #8c2d19;
-      --terracotta-dark: #6d2212;
+      --gold: #b08d57;
+      --gold-light: #d6bc8e;
+      --maroon: #5e1914;
+      --maroon-dark: #45110d;
       --wa-green: #15803d;
       --wa-green-dark: #166534;
-      --heading: #14213d;
-      --text: #3b3734;
-      --muted: #6c665f;
-      --border: #e5ddd0;
-      --radius: 14px;
-      --shadow-sm: 0 4px 16px rgba(20, 33, 61, 0.06);
-      --shadow-md: 0 12px 30px rgba(20, 33, 61, 0.1);
-      --shadow-lg: 0 22px 50px rgba(20, 33, 61, 0.16);
+      --text: #3d3834;
+      --muted: #766f68;
+      --border: #e3dacd;
+      --shadow-sm: 0 4px 20px rgba(22, 20, 18, 0.05);
+      --shadow-lg: 0 24px 60px rgba(22, 20, 18, 0.16);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
+      background-color: var(--ivory);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.7;
       overflow-x: hidden;
     }
-    h1, h2, h3, h4, .brand-name {
-      font-family: 'Playfair Display', Georgia, serif;
-      color: var(--heading);
-      line-height: 1.2;
+
+    h1, h2, h3, h4, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--obsidian);
+      font-weight: 600;
+      line-height: 1.15;
     }
+
     a { color: inherit; text-decoration: none; }
     button, input, select, textarea { font-family: inherit; }
     img { display: block; max-width: 100%; }
 
-    .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 24px; }
+    .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 28px; }
 
-    /* Top Bar */
-    .top-bar {
-      background: var(--navy);
-      color: #f8e3b0;
-      font-size: 0.82rem;
-      padding: 8px 16px;
-      font-weight: 500;
-    }
-    .top-bar-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .top-bar a { color: #ffffff; font-weight: 600; text-decoration: underline; }
-
-    /* Sticky Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .header-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      height: 78px;
-      gap: 18px;
-    }
-    .brand { display: flex; flex-direction: column; }
-    .brand-name { font-size: 1.32rem; font-weight: 700; color: var(--navy); }
-    .brand-sub {
+    /* Editorial Eyebrow */
+    .eyebrow {
+      display: inline-block;
+      font-family: 'DM Sans', sans-serif;
       font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--saffron);
-      margin-top: 2px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      margin-bottom: 10px;
     }
-    .nav { display: flex; align-items: center; gap: 20px; font-size: 0.9rem; font-weight: 600; }
-    .nav a { color: var(--heading); transition: color 0.15s ease; }
-    .nav a:hover { color: var(--terracotta); }
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 11px;
-      font-size: 1.25rem;
-      color: var(--navy);
-      cursor: pointer;
+
+    .gold-rule {
+      width: 52px;
+      height: 1.5px;
+      background: var(--gold);
+      margin: 16px 0 22px;
     }
 
     /* Buttons */
@@ -114,474 +75,446 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
-      border-radius: 8px;
-      font-size: 0.93rem;
+      padding: 13px 26px;
+      font-size: 0.8rem;
       font-weight: 700;
-      border: none;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      border-radius: 2px;
+      border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+      transition: all 0.25s ease;
     }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-primary { background: var(--terracotta); color: #ffffff; }
-    .btn-primary:hover { background: var(--terracotta-dark); }
-    .btn-navy { background: var(--navy); color: #ffffff; }
-    .btn-navy:hover { background: var(--navy-light); }
-    .btn-light { background: #ffffff; color: var(--navy); border: 1px solid var(--border); }
-    .btn-light:hover { border-color: var(--navy); }
-    .btn-outline-light {
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border: 1.5px solid rgba(255, 255, 255, 0.5);
-    }
-    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.18); }
-    .btn-wa { background: var(--wa-green); color: #ffffff; }
+    .btn-gold { background: var(--gold); color: #ffffff; }
+    .btn-gold:hover { background: #967542; }
+    .btn-dark { background: var(--obsidian); color: #ffffff; }
+    .btn-dark:hover { background: var(--maroon); }
+    .btn-outline { background: transparent; color: var(--obsidian); border-color: var(--obsidian); }
+    .btn-outline:hover { background: var(--obsidian); color: #ffffff; }
+    .btn-outline-light { background: transparent; color: #ffffff; border-color: rgba(255, 255, 255, 0.55); }
+    .btn-outline-light:hover { background: #ffffff; color: var(--obsidian); }
+    .btn-wa { background: var(--wa-green); color: #ffffff; border-radius: 3px; }
     .btn-wa:hover { background: var(--wa-green-dark); }
 
-    /* Hero */
-    .hero {
-      background:
-        linear-gradient(102deg, rgba(20, 33, 61, 0.94) 0%, rgba(20, 33, 61, 0.72) 56%, rgba(20, 33, 61, 0.42) 100%),
-        url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    /* Header (Transparent -> Solid on Scroll) */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+      padding: 18px 0;
       color: #ffffff;
-      padding: 76px 0 88px;
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.85fr;
-      gap: 44px;
-      align-items: center;
+    .site-header.scrolled {
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--obsidian);
+      padding: 12px 0;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(8px);
     }
-    .hero-badge {
-      display: inline-flex;
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
       align-items: center;
-      gap: 8px;
-      background: rgba(200, 122, 25, 0.22);
-      border: 1px solid rgba(248, 227, 176, 0.45);
-      color: #fde6aa;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.78rem;
+      gap: 20px;
+    }
+    .brand { display: flex; flex-direction: column; }
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      margin-bottom: 20px;
+      letter-spacing: 0.03em;
+      line-height: 1.05;
+    }
+    .brand-sub {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.24em;
+      color: var(--gold-light);
+      margin-top: 3px;
+    }
+    .site-header.scrolled .brand-sub { color: var(--gold); }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+    .nav a { opacity: 0.9; transition: opacity 0.2s ease, color 0.2s ease; }
+    .nav a:hover { opacity: 1; color: var(--gold-light); }
+    .site-header.scrolled .nav a:hover { color: var(--gold); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid currentColor;
+      color: inherit;
+      padding: 6px 11px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Full-Bleed Luxury Hero */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background:
+        linear-gradient(180deg, rgba(22, 20, 18, 0.58) 0%, rgba(22, 20, 18, 0.42) 45%, rgba(22, 20, 18, 0.88) 100%),
+        url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;
+      color: #ffffff;
+      padding: 140px 0 42px;
+    }
+    .hero-content {
+      max-width: 780px;
+      margin-bottom: 56px;
     }
     .hero h1 {
       color: #ffffff;
-      font-size: clamp(2.3rem, 4.4vw, 3.6rem);
-      line-height: 1.1;
+      font-size: clamp(2.8rem, 5.5vw, 4.6rem);
+      font-weight: 500;
+      letter-spacing: 0.01em;
       margin-bottom: 18px;
     }
-    .hero p { font-size: 1.07rem; color: #e8e4dc; max-width: 580px; margin-bottom: 26px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
-    .hero-bullets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.88rem;
-      color: #f8e3b0;
-      font-weight: 600;
+    .hero p {
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 600px;
+      margin-bottom: 28px;
     }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
-    /* Quick Book Card */
-    .quick-book {
+    /* Horizontal Floating Booking Bar (Taj / Four Seasons Style) */
+    .booking-bar {
       background: var(--surface);
-      color: var(--heading);
-      border-radius: 16px;
-      padding: 28px;
+      color: var(--obsidian);
+      padding: 20px 24px;
       box-shadow: var(--shadow-lg);
-      border-top: 4px solid var(--saffron);
+      border-top: 3px solid var(--gold);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr) 1.1fr auto;
+      gap: 16px;
+      align-items: end;
     }
-    .quick-book h3 { font-size: 1.4rem; margin-bottom: 4px; }
-    .quick-book .qb-sub { font-size: 0.86rem; color: var(--muted); margin-bottom: 18px; }
-    .qb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
-    .field { display: flex; flex-direction: column; gap: 5px; }
-    .field label { font-size: 0.8rem; font-weight: 700; color: var(--navy); }
-    .field input, .field select, .field textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1.5px solid var(--border);
-      border-radius: 8px;
-      font-size: 0.92rem;
-      color: var(--heading);
-      background: #ffffff;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus {
-      outline: none;
-      border-color: var(--navy);
-    }
-    .qb-summary {
-      background: var(--saffron-soft);
-      border: 1px solid #f2d59b;
-      border-radius: 8px;
-      padding: 12px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin: 14px 0;
+    .bb-field { display: flex; flex-direction: column; gap: 6px; }
+    .bb-field label {
+      font-size: 0.68rem;
       font-weight: 700;
-      color: var(--navy);
-    }
-    .qb-note { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 10px; }
-
-    /* Trust Strip */
-    .trust-strip {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 26px 0;
-    }
-    .trust-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
-    .trust-item { border-left: 3px solid var(--saffron); padding-left: 12px; }
-    .trust-item strong { display: block; font-size: 0.94rem; color: var(--navy); }
-    .trust-item span { font-size: 0.8rem; color: var(--muted); }
-
-    /* Section Shell */
-    .section { padding: 74px 0; }
-    .section-linen { background: var(--linen); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .section-white { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-bottom: 34px;
-    }
-    .eyebrow {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--saffron);
-      display: block;
-      margin-bottom: 6px;
+      letter-spacing: 0.16em;
+      color: var(--muted);
     }
-    .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
-    .section-head p { max-width: 520px; color: var(--muted); font-size: 0.96rem; }
+    .bb-field input, .bb-field select {
+      border: none;
+      border-bottom: 1px solid var(--border);
+      padding: 8px 2px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--obsidian);
+      background: transparent;
+      width: 100%;
+    }
+    .bb-field input:focus, .bb-field select:focus { outline: none; border-bottom-color: var(--gold); }
+    .bb-est {
+      border-left: 1px solid var(--border);
+      padding-left: 16px;
+    }
+    .bb-est span { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); }
+    .bb-est strong { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; color: var(--maroon); line-height: 1.1; }
 
-    /* About Section */
-    .about-grid {
+    /* Sections */
+    .section { padding: 92px 0; }
+    .section-sand { background: var(--sand); }
+    .section-white { background: var(--surface); }
+    .section-dark { background: var(--obsidian); color: #e7e2da; }
+    .section-dark h2, .section-dark h3 { color: #ffffff; }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 52px;
+    }
+    .section-head.center { text-align: center; margin-left: auto; margin-right: auto; }
+    .section-head.center .gold-rule { margin-left: auto; margin-right: auto; }
+    .section-head h2 { font-size: clamp(2.1rem, 3.6vw, 3rem); margin-bottom: 12px; }
+    .section-head p { color: var(--muted); font-size: 0.98rem; }
+    .section-dark .section-head p { color: #bcb5ab; }
+
+    /* Editorial Story Split */
+    .story-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 44px;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 64px;
       align-items: center;
     }
-    .about-img-wrap { position: relative; }
-    .about-img-wrap img {
+    .story-img { position: relative; }
+    .story-img img {
       width: 100%;
-      height: 410px;
+      height: 500px;
       object-fit: cover;
-      border-radius: 16px;
-      box-shadow: var(--shadow-md);
-    }
-    .about-float-card {
-      position: absolute;
-      bottom: -20px;
-      right: 20px;
-      background: var(--navy);
-      color: #ffffff;
-      padding: 16px 22px;
-      border-radius: 12px;
       box-shadow: var(--shadow-lg);
-      border-left: 4px solid var(--saffron);
     }
-    .about-float-card strong { display: block; font-size: 1.35rem; color: #fde6aa; }
-    .about-float-card span { font-size: 0.82rem; color: #e2e8f0; }
+    .story-caption {
+      position: absolute;
+      bottom: 24px;
+      left: -24px;
+      background: var(--obsidian);
+      color: #ffffff;
+      padding: 18px 24px;
+      border-left: 3px solid var(--gold);
+      max-width: 280px;
+    }
+    .story-caption strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      display: block;
+      color: var(--gold-light);
+    }
+    .story-caption span { font-size: 0.8rem; color: #d6d0c7; }
 
-    .stats-row {
+    .story-pillars {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 26px;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
     }
-    .stat-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-    }
-    .stat-box strong { display: block; font-size: 1.35rem; color: var(--terracotta); font-family: 'Playfair Display', serif; }
-    .stat-box span { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .pillar strong { display: block; font-size: 0.92rem; color: var(--obsidian); margin-bottom: 3px; }
+    .pillar span { font-size: 0.85rem; color: var(--muted); }
 
-    /* Rooms */
-    .rooms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    /* Accommodations Grid */
+    .rooms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
     .room-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .room-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .room-img { position: relative; height: 270px; overflow: hidden; }
+    .room-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .room-card:hover .room-img img { transform: scale(1.06); }
+    .room-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--obsidian);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      padding: 6px 12px;
+    }
+    .room-body { padding: 28px; display: flex; flex-direction: column; flex: 1; }
+    .room-meta {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .room-body h3 { font-size: 1.75rem; margin-bottom: 10px; }
+    .room-body p { font-size: 0.92rem; color: var(--muted); margin-bottom: 18px; }
+    .room-specs {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 0.82rem;
+      margin-bottom: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .room-specs li::before { content: "— "; color: var(--gold); }
+    .room-footer {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .room-price strong { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; color: var(--obsidian); display: block; line-height: 1; }
+    .room-price span { font-size: 0.76rem; color: var(--muted); }
+
+    /* Bespoke Services & Transport (St. Regis / Taj Style) */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .service-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(176, 141, 87, 0.28);
+      padding: 34px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.1rem;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+      line-height: 1;
+    }
+    .service-card h3 { font-size: 1.55rem; margin-bottom: 12px; }
+    .service-card p { font-size: 0.92rem; color: #cbc4ba; margin-bottom: 20px; flex: 1; }
+    .service-list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 0.85rem; color: #e7e2da; margin-bottom: 24px; }
+    .service-list li::before { content: "✦ "; color: var(--gold); font-size: 0.72rem; }
+
+    /* Curated Experiences (BrijRama Style) */
+    .exp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .exp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 36px;
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .room-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
-    .room-img { position: relative; height: 235px; overflow: hidden; }
-    .room-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
-    .room-card:hover .room-img img { transform: scale(1.05); }
-    .room-badge {
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      background: var(--saffron);
-      color: #ffffff;
-      font-size: 0.73rem;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-    .room-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
-    .room-meta { font-size: 0.82rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
-    .room-body h3 { font-size: 1.38rem; margin-bottom: 8px; }
-    .room-body p { font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
-    .room-features { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 0.82rem; margin-bottom: 18px; }
-    .room-features li::before { content: "✓ "; color: var(--wa-green); font-weight: 700; }
-    .room-footer {
-      margin-top: auto;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+    .exp-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 14px; }
+    .exp-top h3 { font-size: 1.85rem; }
+    .exp-price { text-align: right; }
+    .exp-price strong { font-family: 'Cormorant Garamond', serif; font-size: 1.85rem; color: var(--maroon); display: block; line-height: 1; }
+    .exp-price span { font-size: 0.76rem; color: var(--muted); }
+    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin: 18px 0 28px; font-size: 0.92rem; }
+    .exp-list li::before { content: "✦ "; color: var(--gold); font-size: 0.74rem; }
+
+    /* Location & Proximity */
+    .loc-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
+    .dist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .dist-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 18px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
     }
-    .price strong { font-size: 1.4rem; color: var(--navy); display: block; line-height: 1.1; }
-    .price span { font-size: 0.78rem; color: var(--muted); }
-
-    /* Offers Band */
-    .offers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .offer-card {
-      background: var(--navy);
-      color: #ffffff;
-      border-radius: var(--radius);
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      border-top: 4px solid var(--saffron);
-    }
-    .offer-card.highlight { background: var(--terracotta); border-top-color: #fde6aa; }
-    .offer-tag {
-      font-size: 0.72rem;
+    .dist-item strong { display: block; font-size: 0.94rem; color: var(--obsidian); }
+    .dist-item small { font-size: 0.78rem; color: var(--muted); }
+    .dist-badge {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
       font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #fde6aa;
-      margin-bottom: 8px;
+      color: var(--maroon);
+      white-space: nowrap;
     }
-    .offer-card h3 { color: #ffffff; font-size: 1.32rem; margin-bottom: 10px; }
-    .offer-card p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.88); margin-bottom: 20px; flex: 1; }
-
-    /* Amenities Grid */
-    .amenities-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-    .amenity-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
+    .concierge-box {
+      background: var(--obsidian);
+      color: #ffffff;
+      padding: 38px;
+      border-top: 3px solid var(--gold);
     }
-    .amenity-box h3 { font-size: 1.15rem; margin-bottom: 12px; color: var(--navy); }
-    .amenity-box ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; }
-    .amenity-box li::before { content: "• "; color: var(--saffron); font-weight: 700; }
-
-    /* Travel Plans + Sample Timeline */
-    .plans-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 34px; }
-    .plan-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-sm);
-    }
-    .plan-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
-    .plan-head h3 { font-size: 1.45rem; }
-    .plan-price { text-align: right; }
-    .plan-price strong { font-size: 1.38rem; color: var(--terracotta); display: block; line-height: 1.1; }
-    .plan-price span { font-size: 0.78rem; color: var(--muted); }
-    .plan-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin: 14px 0 22px; font-size: 0.92rem; }
-    .plan-list li::before { content: "✓ "; color: var(--saffron); font-weight: 700; }
-
-    .itinerary-strip {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-    }
-    .itinerary-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 16px; }
-    .it-step { border-left: 3px solid var(--navy); padding-left: 14px; }
-    .it-step span { font-size: 0.76rem; font-weight: 700; color: var(--saffron); text-transform: uppercase; }
-    .it-step strong { display: block; font-size: 0.98rem; color: var(--navy); margin: 2px 0 4px; }
-    .it-step p { font-size: 0.84rem; color: var(--muted); }
+    .concierge-box h3 { color: #ffffff; font-size: 1.85rem; margin-bottom: 12px; }
+    .concierge-box p { font-size: 0.93rem; color: #cbc4ba; margin-bottom: 22px; }
+    .concierge-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; margin-bottom: 26px; }
 
     /* Gallery */
-    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
     .filter-btn {
-      background: var(--bg);
+      background: transparent;
       border: 1px solid var(--border);
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--navy);
+      padding: 9px 20px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--obsidian);
       cursor: pointer;
+      transition: all 0.2s ease;
     }
-    .filter-btn.active, .filter-btn:hover { background: var(--navy); color: #ffffff; border-color: var(--navy); }
-    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .gallery-item {
-      position: relative;
-      height: 245px;
-      border-radius: 10px;
-      overflow: hidden;
-      cursor: pointer;
-      box-shadow: var(--shadow-sm);
-    }
-    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+    .filter-btn.active, .filter-btn:hover { background: var(--obsidian); color: #ffffff; border-color: var(--obsidian); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .gallery-item { position: relative; height: 270px; overflow: hidden; cursor: pointer; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
     .gallery-item:hover img { transform: scale(1.06); }
     .gallery-cap {
       position: absolute;
       inset: auto 0 0 0;
-      padding: 20px 14px 12px;
-      background: linear-gradient(transparent, rgba(20, 33, 61, 0.88));
+      padding: 24px 18px 14px;
+      background: linear-gradient(transparent, rgba(22, 20, 18, 0.85));
       color: #ffffff;
       font-size: 0.88rem;
-      font-weight: 600;
+      letter-spacing: 0.03em;
     }
 
-    /* Location & Landmarks */
-    .loc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: start; }
-    .landmark-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .landmark {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .landmark strong { font-size: 0.9rem; color: var(--navy); display: block; }
-    .landmark small { font-size: 0.76rem; color: var(--muted); }
-    .landmark-dist {
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--terracotta);
-      background: var(--saffron-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-    .contact-card {
-      background: var(--navy);
-      color: #f8fafc;
-      border-radius: var(--radius);
-      padding: 30px;
-      border-top: 4px solid var(--saffron);
-    }
-    .contact-card h3 { color: #fde6aa; font-size: 1.48rem; margin-bottom: 10px; }
-    .contact-card p { font-size: 0.94rem; color: #dbe2ef; margin-bottom: 18px; }
-    .contact-card ul { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; margin-bottom: 22px; }
-
-    /* Reviews */
-    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    /* Guest Reflections */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
     .review-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow-sm);
+      padding: 32px 28px;
     }
-    .stars { color: var(--saffron); font-size: 1.05rem; margin-bottom: 10px; letter-spacing: 2px; }
-    .review-card p { font-size: 0.94rem; font-style: italic; color: var(--heading); margin-bottom: 14px; }
-    .reviewer { font-size: 0.84rem; font-weight: 700; color: var(--muted); }
+    .stars { color: var(--gold); letter-spacing: 3px; font-size: 0.95rem; margin-bottom: 14px; }
+    .review-card blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.32rem;
+      font-style: italic;
+      color: var(--obsidian);
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+    .reviewer { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); font-weight: 700; }
 
-    /* FAQ Accordion */
-    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-    }
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
     .faq-q {
       width: 100%;
       background: none;
       border: none;
-      padding: 18px 20px;
+      padding: 22px 0;
       text-align: left;
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--navy);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--obsidian);
       display: flex;
       justify-content: space-between;
       align-items: center;
       cursor: pointer;
     }
-    .faq-a {
-      display: none;
-      padding: 0 20px 18px;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
+    .faq-a { display: none; padding-bottom: 22px; font-size: 0.94rem; color: var(--muted); }
     .faq-item.open .faq-a { display: block; }
+    .faq-icon { font-family: 'DM Sans', sans-serif; font-size: 1.3rem; color: var(--gold); transition: transform 0.2s ease; }
     .faq-item.open .faq-icon { transform: rotate(45deg); }
-    .faq-icon { font-size: 1.3rem; color: var(--saffron); transition: transform 0.2s ease; }
 
     /* Footer */
     .site-footer {
-      background: #0e172a;
-      color: #cbd5e1;
-      padding: 52px 0 26px;
+      background: #100e0c;
+      color: #a8a097;
+      padding: 64px 0 28px;
       font-size: 0.88rem;
     }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
-      gap: 32px;
-      margin-bottom: 32px;
-    }
-    .footer-grid h4 { color: #fde6aa; font-size: 1.05rem; margin-bottom: 12px; }
-    .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.1fr; gap: 36px; margin-bottom: 40px; }
+    .footer-grid h4 { color: var(--gold-light); font-size: 1.25rem; margin-bottom: 14px; }
+    .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
     .footer-grid a:hover { color: #ffffff; }
     .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 22px;
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      font-size: 0.82rem;
-      color: #94a3b8;
+      font-size: 0.8rem;
     }
-
-    /* Floating WhatsApp Button */
-    .wa-float {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 150;
-      background: var(--wa-green);
-      color: #ffffff;
-      padding: 13px 20px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      box-shadow: 0 10px 26px rgba(21, 128, 61, 0.38);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border: none;
-      cursor: pointer;
-    }
-    .wa-float:hover { background: var(--wa-green-dark); }
 
     /* Modals & Lightbox */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(14, 23, 42, 0.78);
+      background: rgba(16, 14, 12, 0.82);
       z-index: 250;
       display: none;
       align-items: center;
@@ -595,293 +528,259 @@
       max-width: 560px;
       max-height: 92vh;
       overflow-y: auto;
-      border-radius: 14px;
-      padding: 28px;
-      box-shadow: var(--shadow-lg);
+      padding: 34px;
+      border-top: 3px solid var(--gold);
       position: relative;
-      border-top: 4px solid var(--saffron);
+      box-shadow: var(--shadow-lg);
     }
     .modal-close {
       position: absolute;
-      top: 14px;
-      right: 18px;
+      top: 16px;
+      right: 20px;
       background: none;
       border: none;
-      font-size: 1.9rem;
+      font-size: 1.8rem;
       color: var(--muted);
       cursor: pointer;
     }
-    .lightbox-img { max-width: 92vw; max-height: 86vh; border-radius: 10px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .m-field { display: flex; flex-direction: column; gap: 6px; }
+    .m-field label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); }
+    .m-field input, .m-field select, .m-field textarea {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--obsidian);
+      background: #ffffff;
+    }
+    .lightbox-img { max-width: 92vw; max-height: 86vh; }
 
     /* Responsive */
-    @media (max-width: 1080px) {
-      .hero-grid, .about-grid, .loc-grid { grid-template-columns: 1fr; }
-      .rooms-grid, .offers-grid, .gallery-grid, .reviews-grid { grid-template-columns: repeat(2, 1fr); }
-      .amenities-grid, .itinerary-steps, .footer-grid { grid-template-columns: repeat(2, 1fr); }
-      .trust-grid { grid-template-columns: repeat(3, 1fr); }
-      .plans-grid { grid-template-columns: 1fr; }
+    @media (max-width: 1120px) {
+      .booking-bar { grid-template-columns: repeat(2, 1fr); }
+      .bb-est { border-left: none; padding-left: 0; }
+      .story-grid, .loc-grid { grid-template-columns: 1fr; gap: 36px; }
+      .story-caption { left: 16px; }
+      .rooms-grid, .services-grid, .gallery-grid, .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .exp-grid, .footer-grid { grid-template-columns: 1fr 1fr; }
     }
-    @media (max-width: 680px) {
+    @media (max-width: 720px) {
       .menu-toggle { display: inline-flex; }
       .nav {
         display: none;
         position: absolute;
-        top: 78px;
+        top: 100%;
         left: 0;
         right: 0;
         background: var(--surface);
-        border-bottom: 1px solid var(--border);
+        color: var(--obsidian);
         flex-direction: column;
-        padding: 18px 24px;
+        padding: 22px 28px;
         align-items: stretch;
-        gap: 14px;
+        gap: 16px;
+        box-shadow: var(--shadow-lg);
       }
       .nav.open { display: flex; }
-      .rooms-grid, .offers-grid, .gallery-grid, .reviews-grid, .amenities-grid,
-      .itinerary-steps, .landmark-grid, .stats-row, .qb-row, .trust-grid, .footer-grid {
+      .booking-bar, .rooms-grid, .services-grid, .exp-grid, .gallery-grid,
+      .reviews-grid, .dist-grid, .story-pillars, .form-grid, .footer-grid {
         grid-template-columns: 1fr;
       }
-      .about-float-card { position: static; margin-top: 14px; }
+      .hero { padding-top: 115px; }
     }
   </style>
 </head>
 <body id="top">
 
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <span>1.2 km from Kashi Vishwanath Temple &bull; Family-Run Hospitality in Varanasi</span>
-      <span>Direct Booking Assistance: <a href="tel:+919999999999">+91 99999 99999</a></span>
-    </div>
-  </div>
-
-  <header class="site-header">
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-name">Siddhivinayak Temple Guesthouse</span>
-        <span class="brand-sub">Stay &bull; Explore &bull; Experience</span>
+        <span class="brand-title">Siddhivinayak</span>
+        <span class="brand-sub">Temple Guesthouse &bull; Varanasi</span>
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
 
       <nav class="nav" id="mainNav">
-        <a href="#about">About</a>
+        <a href="#story">Our Story</a>
         <a href="#rooms">Rooms</a>
-        <a href="#amenities">Amenities</a>
-        <a href="#travel">Travel Plans</a>
-        <a href="#gallery">Gallery</a>
+        <a href="#services">Bespoke Services</a>
+        <a href="#experiences">Guided Tours</a>
         <a href="#location">Location</a>
-        <a href="#faq">FAQ</a>
-        <button type="button" class="btn btn-primary" data-open-booking="Super Deluxe Room">Book Your Stay</button>
+        <a href="#gallery">Gallery</a>
+        <button type="button" class="btn btn-gold" data-open-booking="Super Deluxe Room">Reserve</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Full-Bleed Hero + Horizontal Booking Bar -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="hero-badge">&#9733; 4.8 / 5 Rated &bull; 200+ Verified Guest Stays</span>
-          <h1>Peaceful, Spotless Stays in the Sacred Heart of Varanasi.</h1>
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow" style="color: var(--gold-light);">Central Varanasi &bull; Family-Run Hospitality</span>
+          <h1>A Warm, Home-Like Sanctuary in the Heart of Kashi.</h1>
           <p>
-            Rest in calm, air-conditioned rooms just minutes from Kashi Vishwanath Temple and Dashashwamedh Ghat. Backed by warm family-run service, clear pricing, and local darshan support.
+            Run by a welcoming Varanasi family right in the center of the city—where sacred temples and ghats are minutes away, every stay feels like home, and our services extend gracefully to your requests.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary" data-open-booking="Super Deluxe Room">Reserve Your Room</button>
-            <a href="#travel" class="btn btn-outline-light">Explore Kashi Plans</a>
-          </div>
-          <div class="hero-bullets">
-            <span>&#10003; Instant WhatsApp Confirmation</span>
-            <span>&#10003; Safe for Families &amp; Seniors</span>
-            <span>&#10003; Zero Hidden Charges</span>
+            <button type="button" class="btn btn-gold" data-open-booking="Super Deluxe Room">Reserve Your Stay</button>
+            <a href="#services" class="btn btn-outline-light">Explore Services &amp; Transfers</a>
           </div>
         </div>
 
-        <!-- Instant Estimator -->
-        <form class="quick-book" id="heroBookForm">
-          <h3>Check Dates &amp; Estimate</h3>
-          <p class="qb-sub">See your stay total immediately before messaging our front desk.</p>
-
-          <div class="qb-row">
-            <div class="field">
-              <label for="hb-in">Check-in Date</label>
-              <input type="date" id="hb-in" required />
-            </div>
-            <div class="field">
-              <label for="hb-out">Check-out Date</label>
-              <input type="date" id="hb-out" required />
-            </div>
+        <!-- Horizontal Quick-Book Bar -->
+        <form class="booking-bar" id="heroBar">
+          <div class="bb-field">
+            <label for="hb-in">Check-In</label>
+            <input type="date" id="hb-in" required />
           </div>
-
-          <div class="qb-row">
-            <div class="field">
-              <label for="hb-room">Room Category</label>
-              <select id="hb-room">
-                <option value="Deluxe Room" data-price="1800">Deluxe (₹1,800/night)</option>
-                <option value="Super Deluxe Room" data-price="2500" selected>Super Deluxe (₹2,500/night)</option>
-                <option value="Family Room" data-price="3500">Family Room (₹3,500/night)</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="hb-guests">Guests</label>
-              <select id="hb-guests">
-                <option>1 Guest</option>
-                <option selected>2 Guests</option>
-                <option>3 Guests</option>
-                <option>4 Guests</option>
-                <option>5+ Guests</option>
-              </select>
-            </div>
+          <div class="bb-field">
+            <label for="hb-out">Check-Out</label>
+            <input type="date" id="hb-out" required />
           </div>
-
-          <div class="qb-summary">
+          <div class="bb-field">
+            <label for="hb-room">Accommodation</label>
+            <select id="hb-room">
+              <option value="Deluxe Room" data-price="1800">Deluxe Room (₹1,800)</option>
+              <option value="Super Deluxe Room" data-price="2500" selected>Super Deluxe (₹2,500)</option>
+              <option value="Family Room" data-price="3500">Family Room (₹3,500)</option>
+            </select>
+          </div>
+          <div class="bb-field">
+            <label for="hb-guests">Guests</label>
+            <select id="hb-guests">
+              <option>1 Guest</option>
+              <option selected>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5+ Guests</option>
+            </select>
+          </div>
+          <div class="bb-est">
             <span id="hb-nights">1 Night Estimate</span>
-            <span id="hb-total">₹2,500</span>
+            <strong id="hb-total">₹2,500</strong>
           </div>
-
-          <button type="submit" class="btn btn-wa" style="width: 100%; padding: 13px;">
-            Book Directly on WhatsApp &rarr;
-          </button>
-          <div class="qb-note">No advance card needed to check availability.</div>
+          <button type="submit" class="btn btn-dark">Check Availability</button>
         </form>
       </div>
     </section>
 
-    <!-- Trust Highlights -->
-    <section class="trust-strip">
-      <div class="container trust-grid">
-        <div class="trust-item">
-          <strong>1.2 km to Temple</strong>
-          <span>Quick access to Kashi Vishwanath</span>
-        </div>
-        <div class="trust-item">
-          <strong>Spotless AC Rooms</strong>
-          <span>Fresh linens &amp; daily housekeeping</span>
-        </div>
-        <div class="trust-item">
-          <strong>High-Speed Wi-Fi</strong>
-          <span>Complimentary across all floors</span>
-        </div>
-        <div class="trust-item">
-          <strong>24/7 Safe &amp; Secure</strong>
-          <span>Family-friendly staff &amp; support</span>
-        </div>
-        <div class="trust-item">
-          <strong>Local Travel Desk</strong>
-          <span>Darshan, boats &amp; Sarnath trips</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="container about-grid">
-        <div class="about-img-wrap">
-          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Siddhivinayak Temple Guesthouse hospitality lounge" loading="lazy" />
-          <div class="about-float-card">
+    <!-- Family Story & Home-Like Hospitality -->
+    <section id="story" class="section">
+      <div class="container story-grid">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=950&q=85" alt="Warm family-run guesthouse interior" loading="lazy" />
+          <div class="story-caption">
             <strong>4.8 / 5 &#9733;</strong>
-            <span>Trusted by 200+ families &amp; pilgrims</span>
+            <span>Cherished by 200+ families &amp; pilgrims visiting Varanasi</span>
           </div>
         </div>
 
         <div>
-          <span class="eyebrow">Our Story &amp; Promise</span>
-          <h2 style="font-size: clamp(1.85rem, 3vw, 2.35rem); margin-bottom: 14px;">Your Calm Home in the Bustling Heart of Kashi</h2>
-          <p style="margin-bottom: 14px;">
-            Siddhivinayak Temple Guesthouse is a family-run stay created for travellers who want more than just a bed near the temple. After a long morning darshan or an evening Ganga Aarti, you return to a quiet, spotless, air-conditioned room with warm, attentive care.
+          <span class="eyebrow">Our Heritage &amp; Philosophy</span>
+          <h2 style="font-size: clamp(2.1rem, 3.4vw, 2.9rem);">Atithi Devo Bhava, Lived Every Day.</h2>
+          <div class="gold-rule"></div>
+          <p style="margin-bottom: 16px;">
+            Unlike impersonal hotels, Siddhivinayak Temple Guesthouse is personally run by a local Varanasi family. Designed with a warm, home-like structure and a genuinely friendly environment, it offers travellers a peaceful retreat right in the center of the city.
           </p>
           <p>
-            From guiding first-time visitors through temple timings to arranging reliable sunrise rowboats and Sarnath day trips, our team handles the small details so your family can focus on the spiritual experience.
+            Whether you are arriving for early-morning Kashi Vishwanath darshan, travelling with elderly parents, or exploring Varanasi for the first time, our doors and services are flexible—easily extended upon your request so your journey remains effortless.
           </p>
 
-          <div class="stats-row">
-            <div class="stat-box"><strong>1.2 km</strong><span>To Vishwanath</span></div>
-            <div class="stat-box"><strong>1.5 km</strong><span>To Dashashwamedh</span></div>
-            <div class="stat-box"><strong>200+</strong><span>Guest Reviews</span></div>
-            <div class="stat-box"><strong>24 / 7</strong><span>Desk Support</span></div>
+          <div class="story-pillars">
+            <div class="pillar">
+              <strong>City-Center Convenience</strong>
+              <span>Every major temple, ghat, and market is just minutes away.</span>
+            </div>
+            <div class="pillar">
+              <strong>Home-Like Warmth</strong>
+              <span>Quiet, clean rooms in a safe, friendly family atmosphere.</span>
+            </div>
+            <div class="pillar">
+              <strong>Tailored on Request</strong>
+              <span>Services, timings, and local help adapt to your needs.</span>
+            </div>
+            <div class="pillar">
+              <strong>Seamless Arrivals</strong>
+              <span>Direct pickup from Airport, Railway, or Bus Station on request.</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Rooms Section -->
-    <section id="rooms" class="section section-linen">
+    <!-- Accommodations -->
+    <section id="rooms" class="section section-sand">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Comfortable Accommodation</span>
-            <h2>Rooms Tailored for Every Traveller</h2>
-          </div>
-          <p>Standard Check-in: 12:00 PM &bull; Check-out: 11:00 AM. Early check-in and luggage storage available upon request.</p>
+        <div class="section-head center">
+          <span class="eyebrow">Accommodations</span>
+          <h2>Restful Rooms &amp; Family Suites</h2>
+          <div class="gold-rule"></div>
+          <p>Thoughtfully maintained, air-conditioned rooms offering spotless comfort after a day along the ghats of Kashi.</p>
         </div>
 
         <div class="rooms-grid">
           <article class="room-card">
             <div class="room-img">
-              <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=850&q=80" alt="Deluxe Room" loading="lazy" />
             </div>
             <div class="room-body">
-              <div class="room-meta">Up to 2 Guests &bull; 1 King Bed</div>
+              <div class="room-meta">2 Guests &bull; 1 King Bed</div>
               <h3>Deluxe Room</h3>
-              <p>A warm, quiet, well-furnished room built with every essential for solo pilgrims and couples visiting Varanasi.</p>
-              <ul class="room-features">
-                <li>Free High-Speed Wi-Fi</li>
-                <li>Split Air Conditioning</li>
-                <li>Flat-Screen LED TV</li>
-                <li>Clean Attached Bath</li>
-                <li>Hot &amp; Cold Water</li>
-                <li>Daily Housekeeping</li>
+              <p>An inviting, well-appointed room designed for solo pilgrims and couples seeking quiet comfort in central Varanasi.</p>
+              <ul class="room-specs">
+                <li>Air Conditioning</li>
+                <li>Complimentary Wi-Fi</li>
+                <li>Attached Bath</li>
+                <li>LED Television</li>
               </ul>
               <div class="room-footer">
-                <div class="price"><strong>₹1,800</strong><span>per night</span></div>
-                <button type="button" class="btn btn-primary" data-open-booking="Deluxe Room">Reserve Room</button>
+                <div class="room-price"><strong>₹1,800</strong><span>per night</span></div>
+                <button type="button" class="btn btn-outline" data-open-booking="Deluxe Room">Reserve</button>
               </div>
             </div>
           </article>
 
           <article class="room-card">
             <div class="room-img">
-              <span class="room-badge">&#9733; Most Popular</span>
-              <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Super Deluxe Room" loading="lazy" />
+              <span class="room-tag">Guest Favourite</span>
+              <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=850&q=80" alt="Super Deluxe Room" loading="lazy" />
             </div>
             <div class="room-body">
-              <div class="room-meta">Up to 3 Guests &bull; 1 King + 1 Single Bed</div>
+              <div class="room-meta">3 Guests &bull; 1 King + 1 Single</div>
               <h3>Super Deluxe Room</h3>
-              <p>Generous floor space and extra bedding ideal for couples travelling with a parent, child, or companion.</p>
-              <ul class="room-features">
-                <li>Free High-Speed Wi-Fi</li>
-                <li>Split Air Conditioning</li>
-                <li>Flat-Screen LED TV</li>
-                <li>Clean Attached Bath</li>
-                <li>Seating &amp; Tea Space</li>
-                <li>24/7 Room Support</li>
+              <p>Generously proportioned for couples travelling with a parent, child, or companion—combining space with home-like ease.</p>
+              <ul class="room-specs">
+                <li>Air Conditioning</li>
+                <li>Complimentary Wi-Fi</li>
+                <li>Attached Bath</li>
+                <li>Extra Seating</li>
               </ul>
               <div class="room-footer">
-                <div class="price"><strong>₹2,500</strong><span>per night</span></div>
-                <button type="button" class="btn btn-primary" data-open-booking="Super Deluxe Room">Reserve Room</button>
+                <div class="room-price"><strong>₹2,500</strong><span>per night</span></div>
+                <button type="button" class="btn btn-dark" data-open-booking="Super Deluxe Room">Reserve</button>
               </div>
             </div>
           </article>
 
           <article class="room-card">
             <div class="room-img">
-              <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" alt="Family Room" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=850&q=80" alt="Family Room" loading="lazy" />
             </div>
             <div class="room-body">
-              <div class="room-meta">Up to 4 Guests &bull; 2 King Beds</div>
-              <h3>Family Room</h3>
-              <p>Our spacious family suite crafted so parents, elders, and small pilgrimage groups can stay comfortably together.</p>
-              <ul class="room-features">
-                <li>2 Full King Beds</li>
-                <li>Free High-Speed Wi-Fi</li>
-                <li>Split Air Conditioning</li>
-                <li>Spacious Attached Bath</li>
-                <li>Luggage Storage</li>
-                <li>Family-First Quiet Wing</li>
+              <div class="room-meta">4 Guests &bull; 2 King Beds</div>
+              <h3>Family Suite</h3>
+              <p>Our spacious family room allowing parents, elders, and small groups to stay together comfortably under one roof.</p>
+              <ul class="room-specs">
+                <li>2 King Beds</li>
+                <li>Air Conditioning</li>
+                <li>Complimentary Wi-Fi</li>
+                <li>Spacious Bath</li>
               </ul>
               <div class="room-footer">
-                <div class="price"><strong>₹3,500</strong><span>per night</span></div>
-                <button type="button" class="btn btn-primary" data-open-booking="Family Room">Reserve Room</button>
+                <div class="room-price"><strong>₹3,500</strong><span>per night</span></div>
+                <button type="button" class="btn btn-outline" data-open-booking="Family Room">Reserve</button>
               </div>
             </div>
           </article>
@@ -889,307 +788,234 @@
       </div>
     </section>
 
-    <!-- Offers & Direct Booking Perks -->
-    <section class="section">
+    <!-- Bespoke Services, Transfers & Extendable Hospitality -->
+    <section id="services" class="section section-dark">
       <div class="container">
         <div class="section-head">
-          <div>
-            <span class="eyebrow">Direct Booking Benefits</span>
-            <h2>Seasonal Offers &amp; Group Stays</h2>
-          </div>
-          <p>Message us directly on WhatsApp for the latest available rates on festival dates, multi-night stays, and group bookings.</p>
+          <span class="eyebrow" style="color: var(--gold-light);">Bespoke Hospitality</span>
+          <h2>Services Extended Upon Your Request</h2>
+          <div class="gold-rule"></div>
+          <p>Every traveller’s journey through Varanasi is personal. Tell us what you need—from station pickups to guided temple visits—and our family will arrange it for you.</p>
         </div>
 
-        <div class="offers-grid">
-          <div class="offer-card">
-            <span class="offer-tag">Extended Stay</span>
-            <h3>Stay 3+ Nights &amp; Save</h3>
-            <p>Planning a relaxed spiritual trip covering Kashi, Sarnath, and nearby temples? Ask for discounted long-stay rates when booking directly.</p>
-            <button type="button" class="btn btn-light" data-open-booking="Super Deluxe Room" data-prefill="Enquiring about 3+ night extended stay discount">Check Long-Stay Rate</button>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-num">01</div>
+            <h3>Door-to-Door Transfers</h3>
+            <p>Arrive without navigating city traffic or haggling. On request, we arrange reliable private transport directly to our guesthouse.</p>
+            <ul class="service-list">
+              <li>Varanasi Junction &amp; Banaras Railway Station</li>
+              <li>Varanasi Inter-State Bus Station</li>
+              <li>Lal Bahadur Shastri International Airport (VNS)</li>
+            </ul>
+            <button type="button" class="btn btn-outline-light" data-open-booking="Super Deluxe Room" data-prefill="Requesting pickup transfer (Airport / Railway / Bus Station)">Request Transfer</button>
           </div>
-          <div class="offer-card highlight">
-            <span class="offer-tag">Direct Advantage</span>
-            <h3>Best Price Guarantee</h3>
-            <p>Skip third-party commission fees. Direct WhatsApp reservations receive priority room allocation and flexible check-in coordination.</p>
-            <button type="button" class="btn btn-light" data-open-booking="Deluxe Room" data-prefill="Requesting direct booking best rate">Claim Direct Rate</button>
+
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <h3>Guided Varanasi Tours</h3>
+            <p>Experience Kashi with trusted local guides who know the history, temple timings, and quietest sunrise routes.</p>
+            <ul class="service-list">
+              <li>Kashi Vishwanath Darshan &amp; heritage lanes</li>
+              <li>Sunrise &amp; Evening Ganga Aarti boat rides</li>
+              <li>Sarnath &amp; full-city private sightseeing</li>
+            </ul>
+            <button type="button" class="btn btn-outline-light" data-open-plan="Custom Guided Tour">Plan a Guided Tour</button>
           </div>
-          <div class="offer-card">
-            <span class="offer-tag">Groups &amp; Festivals</span>
-            <h3>Festival &amp; Family Packages</h3>
-            <p>Visiting for Dev Deepawali, Mahashivratri, or a family pilgrimage? Reserve multiple rooms together with custom cab and boat assistance.</p>
-            <button type="button" class="btn btn-light" data-open-booking="Family Room" data-prefill="Enquiring about group/festival room package">Enquire for Group</button>
+
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <h3>Personalised Home-Style Care</h3>
+            <p>Because we are a family-run guesthouse, our services are never rigid—we gladly extend assistance to match your schedule.</p>
+            <ul class="service-list">
+              <li>Flexible early check-in &amp; luggage holding</li>
+              <li>Senior-citizen &amp; family-friendly assistance</li>
+              <li>Custom local food, craft &amp; itinerary guidance</li>
+            </ul>
+            <button type="button" class="btn btn-outline-light" data-open-booking="Deluxe Room" data-prefill="Enquiring about custom / extended stay services">Make a Request</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Complete Amenities -->
-    <section id="amenities" class="section section-white">
+    <!-- Curated Guided Tours -->
+    <section id="experiences" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Everything You Need</span>
-            <h2>Guest House Amenities &amp; Services</h2>
-          </div>
-          <p>Thoughtful essentials designed for effortless rest before and after temple visits.</p>
+        <div class="section-head center">
+          <span class="eyebrow">Curated Journeys</span>
+          <h2>Guided Varanasi Experiences</h2>
+          <div class="gold-rule"></div>
+          <p>Choose one of our popular itineraries or ask our desk to craft a custom tour tailored to your days and group size.</p>
         </div>
 
-        <div class="amenities-grid">
-          <div class="amenity-box">
-            <h3>Room Comforts</h3>
-            <ul>
-              <li>Air conditioning in all rooms</li>
-              <li>Fresh sanitized bed linens &amp; towels</li>
-              <li>Attached western bathrooms</li>
-              <li>24-hour hot water geyser</li>
-              <li>Flat-screen LED TV &amp; seating</li>
-            </ul>
-          </div>
-          <div class="amenity-box">
-            <h3>Safety &amp; Convenience</h3>
-            <ul>
-              <li>24/7 front-desk assistance</li>
-              <li>CCTV-monitored common areas</li>
-              <li>Power backup for uninterrupted stay</li>
-              <li>Complimentary luggage storage</li>
-              <li>High-speed Wi-Fi throughout</li>
-            </ul>
-          </div>
-          <div class="amenity-box">
-            <h3>Darshan &amp; Travel Help</h3>
-            <ul>
-              <li>Kashi Vishwanath temple guidance</li>
-              <li>Sunrise &amp; Ganga Aarti boat bookings</li>
-              <li>Sarnath &amp; city sightseeing cabs</li>
-              <li>Railway station &amp; airport transfers</li>
-              <li>Custom multi-day itinerary planning</li>
-            </ul>
-          </div>
-          <div class="amenity-box">
-            <h3>Local Hospitality</h3>
-            <ul>
-              <li>Filtered RO drinking water</li>
-              <li>Morning tea &amp; local snack tips</li>
-              <li>Trusted Banarasi food &amp; silk guides</li>
-              <li>Doctor-on-call assistance</li>
-              <li>Senior-citizen-friendly guidance</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Travel Plans & Sample Itinerary -->
-    <section id="travel" class="section section-linen">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Curated Varanasi Experiences</span>
-            <h2>Plan More Than Just Your Stay</h2>
-          </div>
-          <p>Combine comfortable accommodation with locally guided temple visits, boat tours, and Sarnath excursions.</p>
-        </div>
-
-        <div class="plans-grid">
-          <div class="plan-card">
-            <div class="plan-head">
+        <div class="exp-grid">
+          <div class="exp-card">
+            <div class="exp-top">
               <div>
                 <span class="eyebrow">2 Days &bull; 1–20 Travellers</span>
                 <h3>Spiritual Varanasi Plan</h3>
               </div>
-              <div class="plan-price"><strong>₹4,500</strong><span>per person</span></div>
+              <div class="exp-price"><strong>₹4,500</strong><span>per person</span></div>
             </div>
-            <p style="font-size: 0.92rem; color: var(--muted);">Ideal for weekend pilgrims wanting Kashi Vishwanath Darshan, iconic ghats, and the evening Aarti without logistics stress.</p>
-            <ul class="plan-list">
+            <p style="font-size: 0.92rem; color: var(--muted);">A serene spiritual immersion covering Kashi Vishwanath, iconic river ghats, and the evening Ganga Aarti.</p>
+            <ul class="exp-list">
               <li>Guided Kashi Vishwanath Darshan assistance</li>
-              <li>Scenic evening Ganga Aarti boat ride</li>
-              <li>Peaceful sunrise southern ghats heritage walk</li>
+              <li>Evening Ganga Aarti boat ride</li>
+              <li>Morning heritage ghat walk</li>
             </ul>
-            <button type="button" class="btn btn-primary" style="margin-top: auto;" data-open-plan="Spiritual Varanasi Plan (₹4,500/person)">Request This Plan</button>
+            <button type="button" class="btn btn-dark" style="margin-top: auto;" data-open-plan="Spiritual Varanasi Plan (₹4,500/person)">Request This Itinerary</button>
           </div>
 
-          <div class="plan-card">
-            <div class="plan-head">
+          <div class="exp-card">
+            <div class="exp-top">
               <div>
                 <span class="eyebrow">4 Days &bull; 2–12 Travellers</span>
                 <h3>Family Varanasi Holiday</h3>
               </div>
-              <div class="plan-price"><strong>₹9,500</strong><span>per person</span></div>
+              <div class="exp-price"><strong>₹9,500</strong><span>per person</span></div>
             </div>
-            <p style="font-size: 0.92rem; color: var(--muted);">A relaxed pace built for families and elders with spacious accommodation and private local transport.</p>
-            <ul class="plan-list">
-              <li>Comfortable Family Room accommodation</li>
-              <li>Guided Sarnath Buddhist heritage day trip</li>
-              <li>Private vehicle for city temples &amp; markets</li>
+            <p style="font-size: 0.92rem; color: var(--muted);">A relaxed, comfortable family retreat pairing spacious stays with private guided sightseeing across Varanasi and Sarnath.</p>
+            <ul class="exp-list">
+              <li>Spacious Family Room accommodation</li>
+              <li>Guided Sarnath Buddhist heritage excursion</li>
+              <li>Private vehicle for city temples &amp; cultural spots</li>
             </ul>
-            <button type="button" class="btn btn-primary" style="margin-top: auto;" data-open-plan="Family Varanasi Holiday (₹9,500/person)">Request This Plan</button>
-          </div>
-        </div>
-
-        <div class="itinerary-strip">
-          <span class="eyebrow">Sample Schedule</span>
-          <h3 style="font-size: 1.45rem;">What a Typical 2-Day Kashi Stay Looks Like</h3>
-          <div class="itinerary-steps">
-            <div class="it-step">
-              <span>Day 1 &bull; Morning</span>
-              <strong>Check-in &amp; Refresh</strong>
-              <p>Arrive smoothly, freshen up in your AC room, and get local tips from our desk.</p>
-            </div>
-            <div class="it-step">
-              <span>Day 1 &bull; Evening</span>
-              <strong>Ganga Aarti Boat Ride</strong>
-              <p>Witness the famous Dashashwamedh Ghat Aarti from the river in comfort.</p>
-            </div>
-            <div class="it-step">
-              <span>Day 2 &bull; Dawn</span>
-              <strong>Temple Darshan</strong>
-              <p>Early Kashi Vishwanath darshan followed by a classic Banarasi breakfast.</p>
-            </div>
-            <div class="it-step">
-              <span>Day 2 &bull; Afternoon</span>
-              <strong>Sarnath or Local Craft</strong>
-              <p>Explore Sarnath’s serene stupas or Banarasi handloom lanes before departure.</p>
-            </div>
+            <button type="button" class="btn btn-dark" style="margin-top: auto;" data-open-plan="Family Varanasi Holiday (₹9,500/person)">Request This Itinerary</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Gallery -->
+    <!-- Central Location & Proximity -->
+    <section id="location" class="section section-sand">
+      <div class="container loc-grid">
+        <div>
+          <span class="eyebrow">The Center of Varanasi</span>
+          <h2 style="font-size: clamp(2rem, 3.2vw, 2.7rem);">Every Landmark Within Easy Reach</h2>
+          <div class="gold-rule"></div>
+          <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 26px;">
+            Positioned in the heart of the city so you spend less time in traffic and more time experiencing Kashi.
+          </p>
+
+          <div class="dist-grid">
+            <div class="dist-item">
+              <div><strong>Kashi Vishwanath Temple</strong><small>Sacred Jyotirlinga Corridor</small></div>
+              <span class="dist-badge">1.2 km</span>
+            </div>
+            <div class="dist-item">
+              <div><strong>Dashashwamedh Ghat</strong><small>Main riverfront &amp; Aarti</small></div>
+              <span class="dist-badge">1.5 km</span>
+            </div>
+            <div class="dist-item">
+              <div><strong>Ganga Aarti Point</strong><small>Evening ceremony</small></div>
+              <span class="dist-badge">1.8 km</span>
+            </div>
+            <div class="dist-item">
+              <div><strong>Varanasi Railway Stn.</strong><small>Pickup available on request</small></div>
+              <span class="dist-badge">3.5 km</span>
+            </div>
+            <div class="dist-item">
+              <div><strong>Sarnath</strong><small>Buddhist heritage site</small></div>
+              <span class="dist-badge">10 km</span>
+            </div>
+            <div class="dist-item">
+              <div><strong>LBS Airport (VNS)</strong><small>Airport transfer on request</small></div>
+              <span class="dist-badge">25 km</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="concierge-box">
+          <span class="eyebrow" style="color: var(--gold-light);">Direct Desk</span>
+          <h3>Speak Directly With Our Family</h3>
+          <p>For instant room availability, custom service requests, or station/airport pickup coordination, message us directly on WhatsApp.</p>
+          <ul>
+            <li><strong>Location:</strong> Central Varanasi, Uttar Pradesh</li>
+            <li><strong>Phone / WhatsApp:</strong> +91 99999 99999</li>
+            <li><strong>Check-In / Out:</strong> 12:00 PM / 11:00 AM (Flexible on request)</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Siddhivinayak+Temple+Guesthouse+Varanasi" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Google Maps &rarr;</a>
+            <button type="button" class="btn btn-wa" data-open-booking="Super Deluxe Room">WhatsApp Concierge</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Gallery -->
     <section id="gallery" class="section section-white">
       <div class="container">
         <div class="section-head">
-          <div>
-            <span class="eyebrow">Visual Tour</span>
-            <h2>Inside Our Guest House &amp; Kashi</h2>
-          </div>
-          <div class="filter-bar" id="galleryFilters">
-            <button type="button" class="filter-btn active" data-filter="all">All Photos</button>
-            <button type="button" class="filter-btn" data-filter="rooms">Rooms</button>
-            <button type="button" class="filter-btn" data-filter="spaces">Spaces</button>
-            <button type="button" class="filter-btn" data-filter="kashi">Around Varanasi</button>
-          </div>
+          <span class="eyebrow">Gallery</span>
+          <h2>A Glimpse of Your Stay</h2>
+          <div class="gold-rule"></div>
         </div>
+
+        <div class="filter-bar" id="galleryFilters">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="rooms">Rooms</button>
+          <button type="button" class="filter-btn" data-filter="spaces">Guesthouse</button>
+          <button type="button" class="filter-btn" data-filter="kashi">Varanasi</button>
+        </div>
+
         <div class="gallery-grid" id="galleryGrid"></div>
       </div>
     </section>
 
-    <!-- Location & Distances -->
-    <section id="location" class="section">
-      <div class="container loc-grid">
-        <div>
-          <span class="eyebrow">Unbeatable Proximity</span>
-          <h2 style="font-size: clamp(1.8rem, 3vw, 2.3rem); margin-bottom: 10px;">Minutes From Every Major Landmark</h2>
-          <p style="color: var(--muted); font-size: 0.94rem; margin-bottom: 22px;">
-            Save time in city traffic by staying right near the spiritual and cultural center of Varanasi.
-          </p>
-
-          <div class="landmark-grid">
-            <div class="landmark">
-              <div><strong>Kashi Vishwanath Temple</strong><small>Sacred Jyotirlinga Corridor</small></div>
-              <span class="landmark-dist">1.2 km</span>
-            </div>
-            <div class="landmark">
-              <div><strong>Dashashwamedh Ghat</strong><small>Main evening Aarti ghat</small></div>
-              <span class="landmark-dist">1.5 km</span>
-            </div>
-            <div class="landmark">
-              <div><strong>Ganga Aarti Point</strong><small>Daily river ceremony</small></div>
-              <span class="landmark-dist">1.8 km</span>
-            </div>
-            <div class="landmark">
-              <div><strong>Varanasi Railway Stn.</strong><small>Junction (BSB)</small></div>
-              <span class="landmark-dist">3.5 km</span>
-            </div>
-            <div class="landmark">
-              <div><strong>Sarnath</strong><small>Buddhist heritage site</small></div>
-              <span class="landmark-dist">10 km</span>
-            </div>
-            <div class="landmark">
-              <div><strong>LBS Airport (VNS)</strong><small>Direct cab pickup available</small></div>
-              <span class="landmark-dist">25 km</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="contact-card">
-          <h3>Reach Us &amp; Get Directions</h3>
-          <p>Speak directly with our family team for quick room confirmation, temple timing advice, or station pickup arrangements.</p>
-          <ul>
-            <li><strong>Property:</strong> Siddhivinayak Temple Guesthouse, Varanasi</li>
-            <li><strong>Phone / WhatsApp:</strong> +91 99999 99999</li>
-            <li><strong>Check-in / Check-out:</strong> 12:00 PM / 11:00 AM</li>
-            <li><strong>Assistance Hours:</strong> Open 24/7 for checked-in guests</li>
-          </ul>
-          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-            <a href="https://www.google.com/maps/search/?api=1&query=Siddhivinayak+Temple+Guesthouse+Varanasi" target="_blank" rel="noopener noreferrer" class="btn btn-light">Open Google Maps &rarr;</a>
-            <button type="button" class="btn btn-wa" data-open-booking="Super Deluxe Room">WhatsApp Front Desk</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Reviews -->
-    <section id="reviews" class="section section-linen">
+    <!-- Guest Reflections -->
+    <section class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Guest Voices</span>
-            <h2>4.8 / 5 From 200+ Happy Stays</h2>
-          </div>
-          <p>Real feedback from families, solo pilgrims, and travellers who chose Siddhivinayak Temple Guesthouse.</p>
+        <div class="section-head center">
+          <span class="eyebrow">Guest Reflections</span>
+          <h2>Words From Our Guests</h2>
+          <div class="gold-rule"></div>
         </div>
 
         <div class="reviews-grid">
           <article class="review-card">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>&ldquo;Amazing stay! The location is perfect, rooms are clean and the staff is very helpful. Highly recommended!&rdquo;</p>
+            <blockquote>&ldquo;Amazing stay! The location is perfect, rooms are clean and the staff is very helpful. Highly recommended!&rdquo;</blockquote>
             <div class="reviewer">Priya Sharma &bull; Verified Guest</div>
           </article>
           <article class="review-card">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>&ldquo;Best experience in Varanasi. The guest house is well-maintained and close to all major attractions.&rdquo;</p>
+            <blockquote>&ldquo;Best experience in Varanasi. The guest house is well-maintained and close to all major attractions.&rdquo;</blockquote>
             <div class="reviewer">Rahul Mehta &bull; 5-Night Stay</div>
           </article>
           <article class="review-card">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>&ldquo;Peaceful atmosphere, super clean bathrooms, and very convenient guidance for Kashi Vishwanath darshan and evening boat rides.&rdquo;</p>
-            <div class="reviewer">Family Traveller &bull; Kashi Visit</div>
+            <blockquote>&ldquo;Truly felt like staying with family in Kashi. They arranged our station pickup and sunrise boat ride seamlessly.&rdquo;</blockquote>
+            <div class="reviewer">Family Guest &bull; Varanasi Trip</div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- FAQ Accordion -->
-    <section id="faq" class="section section-white">
+    <!-- FAQ -->
+    <section class="section section-white">
       <div class="container">
-        <div class="section-head" style="justify-content: center; text-align: center;">
-          <div>
-            <span class="eyebrow">Helpful Answers</span>
-            <h2>Frequently Asked Questions</h2>
-          </div>
+        <div class="section-head center">
+          <span class="eyebrow">Good to Know</span>
+          <h2>Frequently Asked Questions</h2>
+          <div class="gold-rule"></div>
         </div>
 
         <div class="faq-list">
           <div class="faq-item open">
-            <button type="button" class="faq-q">How far is the guest house from Kashi Vishwanath Temple and the ghats?<span class="faq-icon">+</span></button>
-            <div class="faq-a">We are located approximately 1.2 km from Kashi Vishwanath Temple, 1.5 km from Dashashwamedh Ghat, and 1.8 km from the evening Ganga Aarti point.</div>
+            <button type="button" class="faq-q">Can you arrange pickup from the railway station, bus station, or airport?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes. On customer request, we gladly arrange private transport directly from Varanasi Railway Station, the Bus Station, or Lal Bahadur Shastri Airport right to our guesthouse.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q">What are the check-in and check-out timings?<span class="faq-icon">+</span></button>
-            <div class="faq-a">Standard check-in is 12:00 PM and check-out is 11:00 AM. Early check-in and luggage storage can be arranged based on room availability—just message us on WhatsApp ahead of arrival.</div>
+            <button type="button" class="faq-q">Do you provide guided tours for tourists visiting Varanasi?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes. We offer guided tours for Kashi Vishwanath Darshan, morning and evening Ganga Aarti boat rides, heritage ghat walks, and Sarnath excursions tailored to your pace.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q">What ID proof is required during check-in?<span class="faq-icon">+</span></button>
-            <div class="faq-a">All adult guests are required to carry a valid government-issued photo ID (Aadhaar Card, Voter ID, Driving Licence, or Passport for international guests).</div>
+            <button type="button" class="faq-q">How close is the guesthouse to Varanasi’s main attractions?<span class="faq-icon">+</span></button>
+            <div class="faq-a">We are situated in the center of Varanasi—1.2 km from Kashi Vishwanath Temple, 1.5 km from Dashashwamedh Ghat, and 3.5 km from Varanasi Railway Station.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q">Can you arrange airport pickup, station transfer, or Ganga boat rides?<span class="faq-icon">+</span></button>
-            <div class="faq-a">Yes. We assist guests with reliable cab pickups from Varanasi Junction (3.5 km) and Lal Bahadur Shastri Airport (25 km), as well as sunrise/evening boat rides and Sarnath day trips.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" class="faq-q">Is this guest house suitable for families and senior citizens?<span class="faq-icon">+</span></button>
-            <div class="faq-a">Absolutely. We are a quiet, family-run property with 24/7 support, clean western bathrooms, air-conditioned rooms, and helpful staff accustomed to assisting families and elders.</div>
+            <button type="button" class="faq-q">Can stay services be customized or extended on request?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes. As a family-run, home-like guesthouse, we are happy to accommodate special requests—whether it is flexible check-in, extra bedding, luggage holding, or local travel support.</div>
           </div>
         </div>
       </div>
@@ -1201,78 +1027,70 @@
       <div class="footer-grid">
         <div>
           <h4>Siddhivinayak Temple Guesthouse</h4>
-          <p style="line-height: 1.65;">
-            Stay &bull; Explore &bull; Experience. Warm family-run hospitality offering clean AC rooms and guided Kashi experiences near Kashi Vishwanath Temple.
-          </p>
+          <p>A warm, family-run sanctuary in the center of Varanasi. Close to every major temple and ghat, with home-like comfort, guided tours, and door-to-door transfers on request.</p>
         </div>
         <div>
-          <h4>Quick Links</h4>
+          <h4>Explore</h4>
           <ul>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#rooms">Rooms &amp; Rates</a></li>
-            <li><a href="#amenities">Amenities</a></li>
-            <li><a href="#travel">Travel Plans</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#rooms">Accommodations</a></li>
+            <li><a href="#services">Bespoke Services</a></li>
+            <li><a href="#experiences">Guided Tours</a></li>
           </ul>
         </div>
         <div>
-          <h4>Guest Info</h4>
+          <h4>Information</h4>
           <ul>
+            <li><a href="#location">Central Location</a></li>
             <li><a href="#gallery">Photo Gallery</a></li>
-            <li><a href="#location">Nearby Landmarks</a></li>
-            <li><a href="#reviews">Guest Reviews</a></li>
-            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#top">Back to Top</a></li>
           </ul>
         </div>
         <div>
-          <h4>Direct Booking</h4>
+          <h4>Direct Desk</h4>
           <ul>
-            <li>Phone: +91 99999 99999</li>
-            <li>Location: Heart of Varanasi, UP</li>
-            <li>Check-in: 12:00 PM &bull; Out: 11:00 AM</li>
+            <li>Central Varanasi, Uttar Pradesh</li>
+            <li>Phone / WhatsApp: +91 99999 99999</li>
+            <li>Transfers: Airport &bull; Rail &bull; Bus</li>
           </ul>
         </div>
       </div>
-
       <div class="footer-bottom">
         <span>&copy; 2026 Siddhivinayak Temple Guesthouse, Varanasi. All rights reserved.</span>
-        <a href="#top" style="color: #fde6aa; font-weight: 700;">Back to Top &uarr;</a>
+        <span>Stay &bull; Explore &bull; Experience</span>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <button type="button" class="wa-float" data-open-booking="Super Deluxe Room">
-    WhatsApp Booking
-  </button>
-
-  <!-- Room Booking Modal -->
+  <!-- Booking Modal -->
   <div class="modal-backdrop" id="bookingModal">
     <div class="modal">
       <button type="button" class="modal-close" data-close="bookingModal">&times;</button>
-      <h3 style="font-size: 1.6rem; margin-bottom: 4px;">Reserve Your Stay</h3>
-      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 18px;">Complete your details to confirm availability directly on WhatsApp.</p>
+      <span class="eyebrow">Direct Reservation</span>
+      <h3 style="font-size: 1.9rem; margin-bottom: 6px;">Reserve Your Stay</h3>
+      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 20px;">Send your stay &amp; transfer details directly to our family desk on WhatsApp.</p>
 
-      <form id="modalBookForm" style="display: flex; flex-direction: column; gap: 12px;">
-        <div class="qb-row">
-          <div class="field">
+      <form id="modalBookForm" style="display: flex; flex-direction: column; gap: 14px;">
+        <div class="form-grid">
+          <div class="m-field">
             <label for="mb-name">Full Name *</label>
             <input type="text" id="mb-name" placeholder="Your full name" required />
           </div>
-          <div class="field">
+          <div class="m-field">
             <label for="mb-phone">Phone / WhatsApp *</label>
             <input type="tel" id="mb-phone" placeholder="10-digit number" required />
           </div>
         </div>
-        <div class="qb-row">
-          <div class="field">
-            <label for="mb-room">Room Type</label>
+        <div class="form-grid">
+          <div class="m-field">
+            <label for="mb-room">Room Category</label>
             <select id="mb-room">
               <option value="Deluxe Room" data-price="1800">Deluxe Room — ₹1,800/night</option>
               <option value="Super Deluxe Room" data-price="2500">Super Deluxe Room — ₹2,500/night</option>
               <option value="Family Room" data-price="3500">Family Room — ₹3,500/night</option>
             </select>
           </div>
-          <div class="field">
+          <div class="m-field">
             <label for="mb-guests">Guests</label>
             <select id="mb-guests">
               <option>1 Guest</option>
@@ -1283,70 +1101,80 @@
             </select>
           </div>
         </div>
-        <div class="qb-row">
-          <div class="field">
-            <label for="mb-in">Check-in Date *</label>
+        <div class="form-grid">
+          <div class="m-field">
+            <label for="mb-in">Check-In *</label>
             <input type="date" id="mb-in" required />
           </div>
-          <div class="field">
-            <label for="mb-out">Check-out Date *</label>
+          <div class="m-field">
+            <label for="mb-out">Check-Out *</label>
             <input type="date" id="mb-out" required />
           </div>
         </div>
-        <div class="field">
-          <label for="mb-notes">Special Request (optional)</label>
-          <textarea id="mb-notes" rows="2" placeholder="Early check-in, extra bed, airport pickup, boat ride..."></textarea>
+        <div class="m-field">
+          <label for="mb-transfer">Transfer Needed? (Optional)</label>
+          <select id="mb-transfer">
+            <option value="None">No transfer needed</option>
+            <option value="Railway Station Pickup">Yes — From Railway Station</option>
+            <option value="Bus Station Pickup">Yes — From Bus Station</option>
+            <option value="Airport Pickup (VNS)">Yes — From Airport (VNS)</option>
+          </select>
         </div>
-        <div class="qb-summary">
-          <span id="mb-nights">1 Night Estimate</span>
-          <span id="mb-total">₹2,500</span>
+        <div class="m-field">
+          <label for="mb-notes">Special Requests</label>
+          <textarea id="mb-notes" rows="2" placeholder="Guided tour, early check-in, extra services..."></textarea>
         </div>
-        <button type="submit" class="btn btn-wa" style="width: 100%; padding: 13px;">Send Booking Request on WhatsApp &rarr;</button>
+        <div style="background: var(--sand); padding: 12px 16px; display: flex; justify-content: space-between; align-items: center;">
+          <span id="mb-nights" style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;">1 Night Estimate</span>
+          <strong id="mb-total" style="font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; color: var(--maroon);">₹2,500</strong>
+        </div>
+        <button type="submit" class="btn btn-wa" style="width: 100%; padding: 14px;">Confirm via WhatsApp &rarr;</button>
       </form>
     </div>
   </div>
 
-  <!-- Travel Plan Modal -->
+  <!-- Guided Tour Modal -->
   <div class="modal-backdrop" id="planModal">
     <div class="modal">
       <button type="button" class="modal-close" data-close="planModal">&times;</button>
-      <h3 style="font-size: 1.6rem; margin-bottom: 4px;">Request a Varanasi Travel Plan</h3>
-      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 18px;">Tell us your dates and group size—we will reply with a tailored plan.</p>
+      <span class="eyebrow">Guided Varanasi Tours</span>
+      <h3 style="font-size: 1.9rem; margin-bottom: 6px;">Plan Your Kashi Experience</h3>
+      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 20px;">Tell us your dates and interests—we will send a personalised itinerary.</p>
 
-      <form id="modalPlanForm" style="display: flex; flex-direction: column; gap: 12px;">
-        <div class="qb-row">
-          <div class="field">
+      <form id="modalPlanForm" style="display: flex; flex-direction: column; gap: 14px;">
+        <div class="form-grid">
+          <div class="m-field">
             <label for="mp-name">Full Name *</label>
             <input type="text" id="mp-name" placeholder="Your full name" required />
           </div>
-          <div class="field">
+          <div class="m-field">
             <label for="mp-phone">Phone / WhatsApp *</label>
             <input type="tel" id="mp-phone" placeholder="10-digit number" required />
           </div>
         </div>
-        <div class="field">
-          <label for="mp-plan">Selected Plan</label>
+        <div class="m-field">
+          <label for="mp-plan">Experience</label>
           <select id="mp-plan">
             <option>Spiritual Varanasi Plan (₹4,500/person)</option>
             <option>Family Varanasi Holiday (₹9,500/person)</option>
-            <option>Custom Itinerary (Not Sure Yet)</option>
+            <option>Custom Guided Tour</option>
           </select>
         </div>
-        <div class="qb-row">
-          <div class="field">
-            <label for="mp-days">Trip Duration (days)</label>
+        <div class="form-grid">
+          <div class="m-field">
+            <label for="mp-days">Days</label>
             <input type="number" id="mp-days" min="1" max="15" value="2" />
           </div>
-          <div class="field">
+          <div class="m-field">
             <label for="mp-travellers">Travellers</label>
-            <input type="number" id="mp-travellers" min="1" max="50" value="2" />
+            <input type="number" id="mp-travellers" min="1" max="40" value="2" />
           </div>
         </div>
-        <div class="field">
-          <label for="mp-notes">Interests &amp; Notes</label>
-          <textarea id="mp-notes" rows="2" placeholder="Temples, Ganga Aarti boat ride, Sarnath, food walk..."></textarea>
+        <div class="m-field">
+          <label for="mp-notes">Preferences</label>
+          <textarea id="mp-notes" rows="2" placeholder="Kashi Vishwanath, Ganga Aarti boat ride, Sarnath, pickup needed..."></textarea>
         </div>
-        <button type="submit" class="btn btn-wa" style="width: 100%; padding: 13px;">Request Plan on WhatsApp &rarr;</button>
+        <button type="submit" class="btn btn-wa" style="width: 100%; padding: 14px;">Request Itinerary on WhatsApp &rarr;</button>
       </form>
     </div>
   </div>
@@ -1358,24 +1186,30 @@
   </div>
 
   <script>
-    // Replace with the guest house's real 10-digit WhatsApp number (keep 91 prefix)
+    // Replace with the guesthouse's real 10-digit WhatsApp number (keep 91 prefix)
     const GUESTHOUSE_WHATSAPP = "919999999999";
 
     const GALLERY_ITEMS = [
-      { title: "Deluxe King Bedroom", cat: "rooms", img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" },
-      { title: "Super Deluxe Room", cat: "rooms", img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" },
-      { title: "Spacious Family Suite", cat: "rooms", img: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" },
-      { title: "Reception & Sitting Lounge", cat: "spaces", img: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" },
-      { title: "Quiet Corridor & Rooms", cat: "spaces", img: "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80" },
-      { title: "Sacred Ganga Riverfront", cat: "kashi", img: "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" }
+      { title: "Deluxe King Room", cat: "rooms", img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=850&q=80" },
+      { title: "Super Deluxe Room", cat: "rooms", img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=850&q=80" },
+      { title: "Family Suite", cat: "rooms", img: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=850&q=80" },
+      { title: "Welcoming Home Lounge", cat: "spaces", img: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=850&q=80" },
+      { title: "Quiet Guest Wing", cat: "spaces", img: "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=850&q=80" },
+      { title: "Sacred Ghats of Kashi", cat: "kashi", img: "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=850&q=80" }
     ];
 
-    // Mobile Navigation
+    // Header scroll transition
+    const header = document.getElementById("siteHeader");
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 50);
+    });
+
+    // Mobile Nav
     const mainNav = document.getElementById("mainNav");
     document.getElementById("menuToggle").addEventListener("click", () => mainNav.classList.toggle("open"));
     mainNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => mainNav.classList.remove("open")));
 
-    // Default Check-in / Check-out
+    // Default dates
     const fmt = (d) => d.toISOString().split("T")[0];
     const today = new Date();
     const tomorrow = new Date(today);
@@ -1383,7 +1217,7 @@
     ["hb-in", "mb-in"].forEach((id) => document.getElementById(id).value = fmt(today));
     ["hb-out", "mb-out"].forEach((id) => document.getElementById(id).value = fmt(tomorrow));
 
-    // Estimate Calculator
+    // Estimate calculator
     function calcEstimate(inId, outId, roomId, nightsId, totalId) {
       const d1 = new Date(document.getElementById(inId).value);
       const d2 = new Date(document.getElementById(outId).value);
@@ -1425,8 +1259,8 @@
       })
     );
 
-    // Hero Quick Book -> Modal
-    document.getElementById("heroBookForm").addEventListener("submit", (e) => {
+    // Hero Booking Bar -> Modal
+    document.getElementById("heroBar").addEventListener("submit", (e) => {
       e.preventDefault();
       document.getElementById("mb-in").value = document.getElementById("hb-in").value;
       document.getElementById("mb-out").value = document.getElementById("hb-out").value;
@@ -1436,36 +1270,37 @@
       openModal("bookingModal");
     });
 
-    // Modal Room Booking -> WhatsApp
+    // Booking -> WhatsApp
     document.getElementById("modalBookForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const { nights, total } = calcEstimate("mb-in", "mb-out", "mb-room", "mb-nights", "mb-total");
       const text = encodeURIComponent(
-        `Namaste Siddhivinayak Temple Guesthouse! I'd like to book a room:\n\n` +
+        `Namaste Siddhivinayak Temple Guesthouse! I'd like to request a stay:\n\n` +
         `Name: ${document.getElementById("mb-name").value.trim()}\n` +
         `Phone: ${document.getElementById("mb-phone").value.trim()}\n` +
         `Room: ${document.getElementById("mb-room").value}\n` +
         `Guests: ${document.getElementById("mb-guests").value}\n` +
-        `Check-in: ${document.getElementById("mb-in").value}\n` +
-        `Check-out: ${document.getElementById("mb-out").value} (${nights} night(s))\n` +
+        `Check-In: ${document.getElementById("mb-in").value}\n` +
+        `Check-Out: ${document.getElementById("mb-out").value} (${nights} night(s))\n` +
+        `Transfer: ${document.getElementById("mb-transfer").value}\n` +
         `Estimated Total: ₹${total.toLocaleString("en-IN")}\n` +
-        `Notes: ${document.getElementById("mb-notes").value.trim() || "None"}`
+        `Special Requests: ${document.getElementById("mb-notes").value.trim() || "None"}`
       );
       window.open(`https://wa.me/${GUESTHOUSE_WHATSAPP}?text=${text}`, "_blank", "noopener,noreferrer");
       closeModal("bookingModal");
     });
 
-    // Travel Plan -> WhatsApp
+    // Guided Tour -> WhatsApp
     document.getElementById("modalPlanForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const text = encodeURIComponent(
-        `Namaste Siddhivinayak Temple Guesthouse! I'd like a Varanasi travel plan:\n\n` +
+        `Namaste Siddhivinayak Temple Guesthouse! I'd like to plan a guided tour:\n\n` +
         `Name: ${document.getElementById("mp-name").value.trim()}\n` +
         `Phone: ${document.getElementById("mp-phone").value.trim()}\n` +
-        `Plan: ${document.getElementById("mp-plan").value}\n` +
+        `Experience: ${document.getElementById("mp-plan").value}\n` +
         `Duration: ${document.getElementById("mp-days").value} day(s)\n` +
         `Travellers: ${document.getElementById("mp-travellers").value}\n` +
-        `Notes: ${document.getElementById("mp-notes").value.trim() || "None"}`
+        `Preferences: ${document.getElementById("mp-notes").value.trim() || "None"}`
       );
       window.open(`https://wa.me/${GUESTHOUSE_WHATSAPP}?text=${text}`, "_blank", "noopener,noreferrer");
       closeModal("planModal");
@@ -1498,9 +1333,7 @@
 
     // FAQ Accordion
     document.querySelectorAll(".faq-q").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        btn.parentElement.classList.toggle("open");
-      });
+      btn.addEventListener("click", () => btn.parentElement.classList.toggle("open"));
     });
 
     renderGallery();
